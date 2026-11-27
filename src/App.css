@@ -1,0 +1,8 @@
+.workspace { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,16rem),1fr)); gap: 1rem; }
+form, section { border: 1px solid #bec5ad; background: #fffdf6; border-radius: 12px; padding: 1.5rem; }
+h2 { margin: 0 0 1.1rem; font-size: 1.1rem; }
+label { display: block; margin: .8rem 0 .3rem; font-weight: 600; }
+input { width: 100%; border: 1px solid #849286; border-radius: 5px; padding: .6rem; font: inherit; color: inherit; }
+section { background: #e2ebdf; overflow-wrap: anywhere; }
+h3 { margin: 1.8rem 0 .3rem; font-size: 2.25rem; }
+p { margin: 0; }
