@@ -6,3 +6,7 @@ input { width: 100%; border: 1px solid #849286; border-radius: 5px; padding: .6r
 section { background: #e2ebdf; overflow-wrap: anywhere; }
 h3 { margin: 1.8rem 0 .3rem; font-size: 2.25rem; }
 p { margin: 0; }
+button { margin: 1rem 0 .4rem; padding: .65rem 1.1rem; border: 0; border-radius: 6px; background: #254c3a; color: white; font: inherit; cursor: pointer; }
+.directory { margin-top: 1rem; background: #fffdf6; }
+.directory ul { padding: 0; list-style: none; }
+.directory li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem; padding: .65rem 0; border-bottom: 1px solid #d6d7ca; }
